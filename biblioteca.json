@@ -1,0 +1,426 @@
+{
+  "exercises": [
+    {
+      "id": "772ee2f51e71",
+      "name": "Press Banca Mancuernas",
+      "muscle": "Pecho"
+    },
+    {
+      "id": "35feb6cc7030",
+      "name": "Press banca inclinado",
+      "muscle": "Pecho"
+    },
+    {
+      "id": "3cb3bc12cec3",
+      "name": "Press hombro mancuernas",
+      "muscle": "Deltoide anterior"
+    },
+    {
+      "id": "5447e5a2a540",
+      "name": "Press francés",
+      "muscle": "Tríceps"
+    },
+    {
+      "id": "3632be784b42",
+      "name": "Peck deck / Contractora",
+      "muscle": "Pecho"
+    },
+    {
+      "id": "a551ade607ad",
+      "name": "Extensión tríceps cuerda",
+      "muscle": "Tríceps"
+    },
+    {
+      "id": "c935a6fa886c",
+      "name": "Katana polea",
+      "muscle": "Tríceps"
+    },
+    {
+      "id": "f7002e4b2872",
+      "name": "Fondos en máquina",
+      "muscle": "Pecho + Tríceps"
+    },
+    {
+      "id": "d88622d4d2d3",
+      "name": "Extension triceps sentado",
+      "muscle": "Tríceps"
+    },
+    {
+      "id": "1b9297894d74",
+      "name": "Remo pecho apoyado agarre prono",
+      "muscle": "Espalda"
+    },
+    {
+      "id": "8ae221b7450b",
+      "name": "Remo en máquina",
+      "muscle": "Espalda"
+    },
+    {
+      "id": "071deb7f5463",
+      "name": "Curl bíceps mancuernas",
+      "muscle": "Bíceps"
+    },
+    {
+      "id": "064fc6a28c64",
+      "name": "Jalón al pecho polea",
+      "muscle": "Espalda"
+    },
+    {
+      "id": "cd6d3b85bdeb",
+      "name": "Dominadas",
+      "muscle": "Espalda"
+    },
+    {
+      "id": "bf39f9d32035",
+      "name": "Curl biceps Polea",
+      "muscle": "Bíceps"
+    },
+    {
+      "id": "fb5ccfe259d5",
+      "name": "Facepull",
+      "muscle": "Deltoide posterior"
+    },
+    {
+      "id": "33dbb0a5bd0d",
+      "name": "Extensión triceps",
+      "muscle": "Tríceps"
+    },
+    {
+      "id": "4757b985cef6",
+      "name": "Elevación lateral tumbado polea",
+      "muscle": "Deltoide lateral"
+    },
+    {
+      "id": "311d1c4305b8",
+      "name": "Curl martillo polea",
+      "muscle": "Bíceps"
+    },
+    {
+      "id": "cdc3611eb981",
+      "name": "Sentadilla hack / pendular",
+      "muscle": "Cuádriceps"
+    },
+    {
+      "id": "618526128189",
+      "name": "Prensa 45º",
+      "muscle": "Cuádriceps"
+    },
+    {
+      "id": "e3ae6e10d14e",
+      "name": "Extensión de cuádriceps",
+      "muscle": "Cuádriceps"
+    },
+    {
+      "id": "cea8cd3691f5",
+      "name": "Curl femoral sentado",
+      "muscle": "Isquiotibiales"
+    },
+    {
+      "id": "f2b4a44057d4",
+      "name": "Curl femoral Maquina extension de cuadriceps",
+      "muscle": "Isquiotibiales"
+    },
+    {
+      "id": "8b251ada8a8e",
+      "name": "Elevación lateral polea",
+      "muscle": "Deltoide lateral"
+    },
+    {
+      "id": "acd03ed6d5d9",
+      "name": "Crunch en polea de rodillas",
+      "muscle": "Abdominales"
+    },
+    {
+      "id": "90508a5a4c02",
+      "name": "Jaca pendular (Gemelos)",
+      "muscle": "Gemelos"
+    },
+    {
+      "id": "3f14eb93ab36",
+      "name": "Máquina abdominales",
+      "muscle": "Abdominales"
+    },
+    {
+      "id": "0f643cf7bf4a",
+      "name": "Prensa horizontal",
+      "muscle": "Cuádriceps"
+    },
+    {
+      "id": "660e3d73da5e",
+      "name": "Elevación de talones en prensa",
+      "muscle": "Gemelos"
+    },
+    {
+      "id": "64626f37b998",
+      "name": "Jalón al pecho agarre doble",
+      "muscle": "Espalda"
+    },
+    {
+      "id": "8abb81651a6d",
+      "name": "Remo Maquina Dorsal agarre neutro",
+      "muscle": "Espalda"
+    },
+    {
+      "id": "146318284d1b",
+      "name": "Curl martillo mancuernas",
+      "muscle": "Bíceps"
+    },
+    {
+      "id": "a0d5d05caf04",
+      "name": "Crunch en polea alta con cuerda",
+      "muscle": "Abdominales"
+    },
+    {
+      "id": "dbc784d73bfb",
+      "name": "Elevación de piernas colgado",
+      "muscle": "Abdominales"
+    },
+    {
+      "id": "e3e5243e9815",
+      "name": "Press banca barra",
+      "muscle": "Pecho"
+    },
+    {
+      "id": "e84d6f8f625e",
+      "name": "Press inclinado barra",
+      "muscle": "Pecho"
+    },
+    {
+      "id": "e9ffe8384a50",
+      "name": "Aperturas con mancuernas",
+      "muscle": "Pecho"
+    },
+    {
+      "id": "ce01ca608210",
+      "name": "Cruce de poleas",
+      "muscle": "Pecho"
+    },
+    {
+      "id": "2e3364723bce",
+      "name": "Fondos en paralelas",
+      "muscle": "Pecho"
+    },
+    {
+      "id": "9d6ab17a8222",
+      "name": "Press declinado mancuernas",
+      "muscle": "Pecho"
+    },
+    {
+      "id": "60d545b06e4e",
+      "name": "Peso muerto",
+      "muscle": "Espalda"
+    },
+    {
+      "id": "22163179a20e",
+      "name": "Remo con barra",
+      "muscle": "Espalda"
+    },
+    {
+      "id": "a6cd6609ff39",
+      "name": "Remo en polea sentado",
+      "muscle": "Espalda"
+    },
+    {
+      "id": "7e8263140f65",
+      "name": "Pull-over en polea",
+      "muscle": "Espalda"
+    },
+    {
+      "id": "b07511a0f1f8",
+      "name": "Sentadilla libre",
+      "muscle": "Cuádriceps"
+    },
+    {
+      "id": "ad6e7cc6d774",
+      "name": "Zancadas con mancuernas",
+      "muscle": "Cuádriceps"
+    },
+    {
+      "id": "0a1e937c3e6b",
+      "name": "Sentadilla búlgara",
+      "muscle": "Cuádriceps"
+    },
+    {
+      "id": "deb59155cc6d",
+      "name": "Sentadilla goblet",
+      "muscle": "Cuádriceps"
+    },
+    {
+      "id": "67946a78fc00",
+      "name": "Peso muerto rumano",
+      "muscle": "Isquiotibiales + Glúteo"
+    },
+    {
+      "id": "be4bc6e0fff8",
+      "name": "Curl femoral tumbado",
+      "muscle": "Isquiotibiales"
+    },
+    {
+      "id": "3c812538cc33",
+      "name": "Hip thrust con barra",
+      "muscle": "Glúteo"
+    },
+    {
+      "id": "92e0f6f2ffe1",
+      "name": "Buenos días",
+      "muscle": "Isquiotibiales"
+    },
+    {
+      "id": "a60244f73559",
+      "name": "Curl bíceps barra",
+      "muscle": "Bíceps"
+    },
+    {
+      "id": "d35ba9a4395d",
+      "name": "Curl concentrado",
+      "muscle": "Bíceps"
+    },
+    {
+      "id": "8e34727c078b",
+      "name": "Curl predicador",
+      "muscle": "Bíceps"
+    },
+    {
+      "id": "ad291e9a3fbc",
+      "name": "Fondos en banco",
+      "muscle": "Tríceps"
+    },
+    {
+      "id": "46a6e95ec3ec",
+      "name": "Press banca agarre cerrado",
+      "muscle": "Tríceps"
+    },
+    {
+      "id": "77749489d2f9",
+      "name": "Plancha",
+      "muscle": "Abdominales"
+    },
+    {
+      "id": "bcc6166c0da4",
+      "name": "Rueda abdominal",
+      "muscle": "Abdominales"
+    },
+    {
+      "id": "4f9848c8aa97",
+      "name": "Press militar barra",
+      "muscle": "Deltoide anterior"
+    },
+    {
+      "id": "c015d86a44d5",
+      "name": "Press militar mancuernas",
+      "muscle": "Deltoide anterior"
+    },
+    {
+      "id": "c20bc287b18f",
+      "name": "Elevación frontal mancuernas",
+      "muscle": "Deltoide anterior"
+    },
+    {
+      "id": "707597bd2cc4",
+      "name": "Press Arnold",
+      "muscle": "Deltoide anterior"
+    },
+    {
+      "id": "c8056279c040",
+      "name": "Elevación lateral mancuernas",
+      "muscle": "Deltoide lateral"
+    },
+    {
+      "id": "75411c7a4aa7",
+      "name": "Elevación lateral en máquina",
+      "muscle": "Deltoide lateral"
+    },
+    {
+      "id": "747dfb529dae",
+      "name": "Remo al cuello",
+      "muscle": "Deltoide lateral"
+    },
+    {
+      "id": "130d30bfc6c6",
+      "name": "Pájaros con mancuernas",
+      "muscle": "Deltoide posterior"
+    },
+    {
+      "id": "36341586fc97",
+      "name": "Peck deck invertido",
+      "muscle": "Deltoide posterior"
+    },
+    {
+      "id": "0d926c8300a5",
+      "name": "Remo agarre abierto",
+      "muscle": "Deltoide posterior"
+    },
+    {
+      "id": "34475597f503",
+      "name": "Cruce de poleas invertido",
+      "muscle": "Deltoide posterior"
+    },
+    {
+      "id": "b948c11b1233",
+      "name": "Elevación de talones de pie",
+      "muscle": "Gemelos"
+    },
+    {
+      "id": "931dd7e8a91f",
+      "name": "Elevación de talones sentado",
+      "muscle": "Gemelos"
+    },
+    {
+      "id": "94083e9c428b",
+      "name": "Elevación de talones a una pierna",
+      "muscle": "Gemelos"
+    },
+    {
+      "id": "mu85wsmc258h6i",
+      "name": "Francés mancuerna",
+      "muscle": "Tríceps"
+    },
+    {
+      "id": "muebu0wb2idhgm",
+      "name": "Polea alta",
+      "muscle": "Pecho"
+    },
+    {
+      "id": "muzb8tnlr9e9hj",
+      "name": "Extensión Tríceps codo atrás",
+      "muscle": "Tríceps"
+    },
+    {
+      "id": "mv6drj4mpf03xu",
+      "name": "Elevación lateral Manc apoyado banco",
+      "muscle": "Deltoide lateral"
+    },
+    {
+      "id": "mvs0zpb25i9w89",
+      "name": "Press inclinado en máquina convergente",
+      "muscle": "Pecho"
+    },
+    {
+      "id": "mvtd2nqyg9uj7k",
+      "name": "Hip-trust máquina BF",
+      "muscle": "Glúteo"
+    },
+    {
+      "id": "mw6nynx1nkh684",
+      "name": "Remo pecho apoyado agarre neutro",
+      "muscle": "Espalda"
+    },
+    {
+      "id": "mw6p527wpavqo3",
+      "name": "Press máquina hi-fitness",
+      "muscle": "Pecho"
+    },
+    {
+      "id": "mwf1kukmurupib",
+      "name": "Curl predicador máquina",
+      "muscle": "Bíceps"
+    },
+    {
+      "id": "mwj9ltbhm9cio6",
+      "name": "Extensión de cadera en banco romano 45°",
+      "muscle": "Glúteo"
+    }
+  ],
+  "routines": [],
+  "sessions": []
+}
